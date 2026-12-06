@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:07:52.721Z",
+  "generated_at": "2026-12-06T17:09:24.250Z",
   "items": {
     "intuition:how-much-stretch": {
       "kind": "intuition",
@@ -244,6 +244,19 @@
       "last_pushed_at": "2026-12-06T17:07:52.806Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:1777": {
+      "kind": "problem",
+      "id": "1777",
+      "title": "Least-Norm Solution of an Underdetermined System",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1777",
+      "path": "problems/1777-least-norm-solution-of-an-underdetermined-system",
+      "first_solved_at": "2026-12-06T17:09:24.370Z",
+      "last_pushed_at": "2026-12-06T17:09:24.370Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
