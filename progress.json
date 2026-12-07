@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:35:19.552Z",
+  "generated_at": "2026-12-07T17:33:06.955Z",
   "items": {
     "intuition:how-much-stretch": {
       "kind": "intuition",
@@ -283,6 +283,19 @@
       "last_pushed_at": "2026-12-07T14:35:19.022Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2026-12-07T17:33:06.584Z",
+      "last_pushed_at": "2026-12-07T17:33:06.584Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
