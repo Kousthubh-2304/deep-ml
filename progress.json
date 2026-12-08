@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:58:25.230Z",
+  "generated_at": "2026-12-08T16:01:59.810Z",
   "items": {
     "intuition:how-much-stretch": {
       "kind": "intuition",
@@ -444,6 +444,19 @@
       "last_pushed_at": "2026-12-08T15:58:24.526Z",
       "language": "python",
       "lines": 30
+    },
+    "intuition:walk-downhill": {
+      "kind": "intuition",
+      "id": "walk-downhill",
+      "title": "Walk downhill",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/walk-downhill",
+      "path": "intuition/walk-downhill-walk-downhill",
+      "first_solved_at": "2026-12-08T16:01:59.016Z",
+      "last_pushed_at": "2026-12-08T16:01:59.016Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
