@@ -24,7 +24,7 @@ def gradient_direction_magnitude(gradient: list) -> dict:
         descent_direction = -g / magnitude
 
     return {
-        "magnitude": float(magnitude),
-        "direction": direction.tolist(),
-        "descent_direction": descent_direction.tolist()
+        "magnitude": magnitude,
+        "direction": direction,
+        "descent_direction": descent_direction
     }

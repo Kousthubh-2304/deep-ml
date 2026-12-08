@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:58:04.858Z",
+  "generated_at": "2026-12-08T15:58:25.230Z",
   "items": {
     "intuition:how-much-stretch": {
       "kind": "intuition",
@@ -441,7 +441,7 @@
       "url": "https://www.deep-ml.com/problems/308",
       "path": "problems/0308-gradient-direction-and-magnitude",
       "first_solved_at": "2026-12-08T15:58:04.071Z",
-      "last_pushed_at": "2026-12-08T15:58:04.071Z",
+      "last_pushed_at": "2026-12-08T15:58:24.526Z",
       "language": "python",
       "lines": 30
     }
