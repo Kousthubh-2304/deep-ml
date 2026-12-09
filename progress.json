@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:15:30.905Z",
+  "generated_at": "2026-12-09T14:22:22.685Z",
   "items": {
     "intuition:how-much-stretch": {
       "kind": "intuition",
@@ -544,6 +544,19 @@
       "last_pushed_at": "2026-12-09T14:15:30.021Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:990": {
+      "kind": "problem",
+      "id": "990",
+      "title": "Learning Rate Range Finder for Linear Regression",
+      "difficulty": "easy",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/990",
+      "path": "problems/0990-learning-rate-range-finder-for-linear-regression",
+      "first_solved_at": "2026-12-09T14:22:21.591Z",
+      "last_pushed_at": "2026-12-09T14:22:21.591Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
