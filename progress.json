@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:02:38.712Z",
+  "generated_at": "2026-12-09T13:40:42.057Z",
   "items": {
     "intuition:how-much-stretch": {
       "kind": "intuition",
@@ -468,6 +468,17 @@
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-12-08T16:02:37.933Z",
       "last_pushed_at": "2026-12-08T16:02:37.933Z"
+    },
+    "math:130": {
+      "kind": "math",
+      "id": "130",
+      "title": "Why Minibatches: Gradient Variance vs Batch Size",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/130",
+      "path": "math/0130-why-minibatches-gradient-variance-vs-batch-size",
+      "first_solved_at": "2026-12-09T13:40:41.163Z",
+      "last_pushed_at": "2026-12-09T13:40:41.163Z"
     }
   }
 }
