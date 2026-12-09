@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:14:12.273Z",
+  "generated_at": "2026-12-09T14:15:30.905Z",
   "items": {
     "intuition:how-much-stretch": {
       "kind": "intuition",
@@ -541,9 +541,9 @@
       "url": "https://www.deep-ml.com/problems/313",
       "path": "problems/0313-numerical-gradient-checking",
       "first_solved_at": "2026-12-09T14:14:11.139Z",
-      "last_pushed_at": "2026-12-09T14:14:11.139Z",
+      "last_pushed_at": "2026-12-09T14:15:30.021Z",
       "language": "python",
-      "lines": 28
+      "lines": 27
     }
   }
 }

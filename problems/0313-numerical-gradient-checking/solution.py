@@ -14,7 +14,6 @@ def numerical_gradient_check(f, x, analytical_grad, epsilon=1e-7):
         tuple: (numerical_grad, relative_error)
     """
     # Your code here
-    analytical_grad = np.asarray(analytical_grad, dtype=float)
     numerical_grad = np.zeros_like(x)
     for i in range(x.size):
         x_plus = x.copy()
