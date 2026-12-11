@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:41:20.204Z",
+  "generated_at": "2026-12-11T19:44:48.933Z",
   "items": {
     "intuition:how-much-stretch": {
       "kind": "intuition",
@@ -627,6 +627,19 @@
       "last_pushed_at": "2026-12-11T19:41:20.168Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:1821": {
+      "kind": "problem",
+      "id": "1821",
+      "title": "Automatic Relevance Determination by Evidence Maximization",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1821",
+      "path": "problems/1821-automatic-relevance-determination-by-evidence-maximization",
+      "first_solved_at": "2026-12-11T19:44:45.206Z",
+      "last_pushed_at": "2026-12-11T19:44:45.206Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
