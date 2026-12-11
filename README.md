@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**49** solved · 27 problems · 0 labs · 17 math · 5 intuition
+**50** solved · 27 problems · 0 labs · 18 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -60,6 +60,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Schur Complements and the Partitioned Inverse](https://www.deep-ml.com/math-problems/409) | medium | 2026-12-06 | [solution](math/0409-schur-complements-and-the-partitioned-inverse) |
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-12-06 | [solution](math/0013-solving-linear-systems) |
 | [Woodbury, Sherman-Morrison and the Matrix Determinant Lemma](https://www.deep-ml.com/math-problems/410) | medium | 2026-12-06 | [solution](math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma) |
+| [ARD: Learning One Prior Precision per Weight by Maximizing the Evidence](https://www.deep-ml.com/math-problems/457) | hard | 2026-12-11 | [solution](math/0457-ard-learning-one-prior-precision-per-weight-by-maximizing-the-evidence) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-12-06 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
 
 ## Intuition

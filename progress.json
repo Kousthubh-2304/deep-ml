@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:33:57.284Z",
+  "generated_at": "2026-12-11T19:35:19.284Z",
   "items": {
     "intuition:how-much-stretch": {
       "kind": "intuition",
@@ -603,6 +603,17 @@
       "path": "math/0455-why-centering-decorrelates-the-intercept-and-the-slope",
       "first_solved_at": "2026-12-11T19:33:57.316Z",
       "last_pushed_at": "2026-12-11T19:33:57.316Z"
+    },
+    "math:457": {
+      "kind": "math",
+      "id": "457",
+      "title": "ARD: Learning One Prior Precision per Weight by Maximizing the Evidence",
+      "difficulty": "hard",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/457",
+      "path": "math/0457-ard-learning-one-prior-precision-per-weight-by-maximizing-the-evidence",
+      "first_solved_at": "2026-12-11T19:35:18.345Z",
+      "last_pushed_at": "2026-12-11T19:35:18.345Z"
     }
   }
 }
