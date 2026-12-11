@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 27 problems · 0 labs · 16 math · 5 intuition
+**49** solved · 27 problems · 0 labs · 17 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -48,6 +48,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-08 | [solution](math/0005-gradient-descent-updates) |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-12-05 | [solution](math/0009-matrix-basics) |
 | [Vector Operations](https://www.deep-ml.com/math-problems/7) | easy | 2026-12-05 | [solution](math/0007-vector-operations) |
+| [Why Centering Decorrelates the Intercept and the Slope](https://www.deep-ml.com/math-problems/455) | easy | 2026-12-11 | [solution](math/0455-why-centering-decorrelates-the-intercept-and-the-slope) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-12-09 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
 | [Bayesian Linear Regression: Posterior and Posterior Predictive](https://www.deep-ml.com/math-problems/454) | medium | 2026-12-11 | [solution](math/0454-bayesian-linear-regression-posterior-and-posterior-predictive) |
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-12-06 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |

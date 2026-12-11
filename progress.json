@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:29:03.653Z",
+  "generated_at": "2026-12-11T19:33:57.284Z",
   "items": {
     "intuition:how-much-stretch": {
       "kind": "intuition",
@@ -592,6 +592,17 @@
       "path": "math/0454-bayesian-linear-regression-posterior-and-posterior-predictive",
       "first_solved_at": "2026-12-11T19:29:03.666Z",
       "last_pushed_at": "2026-12-11T19:29:03.666Z"
+    },
+    "math:455": {
+      "kind": "math",
+      "id": "455",
+      "title": "Why Centering Decorrelates the Intercept and the Slope",
+      "difficulty": "easy",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/455",
+      "path": "math/0455-why-centering-decorrelates-the-intercept-and-the-slope",
+      "first_solved_at": "2026-12-11T19:33:57.316Z",
+      "last_pushed_at": "2026-12-11T19:33:57.316Z"
     }
   }
 }
